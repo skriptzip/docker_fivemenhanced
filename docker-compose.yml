@@ -1,6 +1,6 @@
 services:
   fivem:
-    build: .
+    image: ghcr.io/skriptzip/fivem-enhanced:latest
     container_name: fivem-server
     restart: unless-stopped
     ports:
