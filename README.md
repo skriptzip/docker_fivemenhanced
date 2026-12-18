@@ -1,4 +1,4 @@
-# FiveM Enhanced Server Docker
+<h1><img src="assets/logo.png" height="40" align="absmiddle" alt=""> FiveM Enhanced Server Docker</h1>
 
 [![Docker Image](https://img.shields.io/badge/docker-fivem--enhanced-blue.svg)](https://github.com/skriptzip/docker_fivemenhanced/pkgs/container/fivem-enhanced)
 [![Build](https://github.com/skriptzip/docker_fivemenhanced/actions/workflows/build.yml/badge.svg)](https://github.com/skriptzip/docker_fivemenhanced/actions/workflows/build.yml)
